@@ -50,3 +50,4 @@ else
   UPDATE_RESULT=$($PSQL "UPDATE users SET games_played = games_played + 1 WHERE username='$USERNAME'")
 fi
 # A comment
+# dummy
